@@ -1,2 +1,3 @@
 # Cours_2
-## New cours
+## The second cours to learn Git & Github
+### My name is youssef chakkaouy 
